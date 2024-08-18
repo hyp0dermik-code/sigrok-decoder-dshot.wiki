@@ -1,5 +1,5 @@
 Nonbidir (active high)
-![1](https://github.com/hyp0dermik-code/sigrok-decoder-dshot/assets/177669/aeaa41d1-a8c3-4059-b417-4ffb1a6a6967)
+![image](https://github.com/user-attachments/assets/f26b1b10-8729-45a9-a9e5-f12bf387dc1a)
 (before checksum for nonbidir fixed)
 
 Bidir (active low)
